@@ -36,3 +36,7 @@ edit files with syntax highlighting, and review changes with a built-in diff.
 - Rust (edition 2024)
 - `gpui-kit` 0.9 with `tree-sitter-rust`, `tree-sitter-toml`, and `tree-sitter-markdown`
 - Native GPU-rendered UI
+
+## License
+
+MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Pekhov14.
