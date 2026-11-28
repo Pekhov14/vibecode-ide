@@ -1,6 +1,6 @@
 # VibeCode
 
-A small native code editor built with Rust and `gpui-kit`.
+A small native code editor built with Rust, `gpui` and `gpui-kit`.
 
 ![VibeCode](VibeCode.webp)
 
