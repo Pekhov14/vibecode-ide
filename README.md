@@ -1,11 +1,9 @@
 # VibeCode
 
-A small native code editor built with Rust, `gpui` and `gpui-kit`.
+Experimental personal project / Work in progress — exploring native GPU-rendered UI in Rust.
 
 ![VibeCode](VibeCode.webp)
 
-VibeCode is a lightweight workspace for everyday editing: open a folder, work with tabs,
-edit files with syntax highlighting, and review changes with a built-in diff.
 
 ## Features
 
