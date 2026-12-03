@@ -1,4 +1,4 @@
-# VibeCode
+# Vibus editor
 
 Experimental personal project / Work in progress — exploring native GPU-rendered UI in Rust.
 
